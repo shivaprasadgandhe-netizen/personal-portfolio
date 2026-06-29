@@ -1,0 +1,608 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>G.Shiva Prasad | Product Manager & Software Engineer</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="navbar-container">
+            <div class="navbar-logo" data-page="home">
+                <span class="logo-text">G.Shiva Prasad</span>
+                <span class="logo-dot"></span>
+            </div>
+            <ul class="nav-menu">
+                <li><a href="#" data-page="home" class="nav-link">Home</a></li>
+                <li><a href="#" data-page="about" class="nav-link">About</a></li>
+                <li><a href="#" data-page="projects" class="nav-link">Projects</a></li>
+                <li><a href="#" data-page="skills" class="nav-link">Skills</a></li>
+                <li><a href="#" data-page="contact" class="nav-link">Contact</a></li>
+            </ul>
+            <div class="hamburger">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Main Content Container -->
+    <main class="main-content">
+        
+        <!-- HOME PAGE -->
+        <section class="page" id="home-page" data-page="home">
+            <div class="hero">
+                <div class="hero-content">
+                    <h1 class="hero-title">
+                        Building <span class="accent-text">intelligent products</span> 
+                        <br>with code & data
+                    </h1>
+                    <p class="hero-subtitle">
+                        Product Manager + Software Engineer | Full-Stack Development | Data Science | AI Systems
+                    </p>
+                    <div class="cta-group">
+                        <button class="btn btn-primary" data-page="projects">View My Work</button>
+                        <button class="btn btn-secondary" data-page="contact">Get in Touch</button>
+                    </div>
+                </div>
+                <div class="hero-visual">
+                    <div class="gradient-orb orb-1"></div>
+                    <div class="gradient-orb orb-2"></div>
+                    <div class="code-snippet">
+                        <code>&lt;portfolio /&gt;</code>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Quick Stats -->
+            <section class="stats-section">
+                <div class="stat-card">
+                    <div class="stat-number">4+</div>
+                    <div class="stat-label">Production Projects</div>
+                </div>
+                <div class="stat-card">
+                    <div class="stat-number">3</div>
+                    <div class="stat-label">Tech Stacks</div>
+                </div>
+                <div class="stat-card">
+                    <div class="stat-number">700+</div>
+                    <div class="stat-label">DSA Problems Solved</div>
+                </div>
+                <div class="stat-card">
+                    <div class="stat-number">100%</div>
+                    <div class="stat-label">Delivery Quality</div>
+                </div>
+            </section>
+
+            <!-- Featured Projects Preview -->
+            <section class="featured-preview">
+                <h2>Featured Projects</h2>
+                <div class="project-preview-grid">
+                    <div class="project-preview-card" data-page="projects">
+                        <div class="preview-icon">🔄</div>
+                        <h3>AI Price Comparison System</h3>
+                        <p>Java Spring Boot + React | E-commerce Intelligence</p>
+                    </div>
+                    <div class="project-preview-card" data-page="projects">
+                        <div class="preview-icon">🎮</div>
+                        <h3>Brain Teaser Game System</h3>
+                        <p>Interactive Widget | Progressive Difficulty</p>
+                    </div>
+                    <div class="project-preview-card" data-page="projects">
+                        <div class="preview-icon">🗄️</div>
+                        <h3>Global E-Commerce Platform</h3>
+                        <p>System Architecture | Multi-site Scraper</p>
+                    </div>
+                </div>
+                <button class="btn btn-primary" data-page="projects" style="margin-top: 2rem;">See All Projects</button>
+            </section>
+        </section>
+
+        <!-- ABOUT PAGE -->
+        <section class="page" id="about-page" data-page="about">
+            <div class="page-header">
+                <h1>About Me</h1>
+                <p class="subtitle">Building products that solve real problems</p>
+            </div>
+
+            <div class="about-content">
+                <div class="about-text">
+                    <h2>Who I Am</h2>
+                    <p>I'm a product manager and full-stack software engineer passionate about creating intelligent systems that bridge the gap between complex technical implementation and seamless user experience.</p>
+                    
+                    <p>Currently enrolled in the <strong>Finlatics PM Projects program</strong>, I'm actively building production-grade systems across multiple domains: full-stack web development, data science tooling, AI-powered applications, and educational platforms.</p>
+
+                    <h2 style="margin-top: 2rem;">My Approach</h2>
+                    <ul class="approach-list">
+                        <li><span class="approach-icon">📐</span> <strong>Strategic Product Design:</strong> Data-driven decision making with rigorous analysis (A/B testing, forecasting, pricing strategy)</li>
+                        <li><span class="approach-icon">🏗️</span> <strong>Production Engineering:</strong> Enterprise-grade architecture using modern tech stacks (Java/Spring Boot, Python, React)</li>
+                        <li><span class="approach-icon">📚</span> <strong>Educational Excellence:</strong> Creating polished, copy-paste-ready learning materials and reference guides</li>
+                        <li><span class="approach-icon">🎯</span> <strong>Deliverable Focus:</strong> End-to-end ownership from design to deployment with zero-cut quality</li>
+                    </ul>
+
+                    <h2 style="margin-top: 2rem;">Recent Work Highlights</h2>
+                    <div class="timeline">
+                        <div class="timeline-item">
+                            <div class="timeline-marker"></div>
+                            <div class="timeline-content">
+                                <h3>AI Price Comparison System (In Progress)</h3>
+                                <p class="timeline-date">June 2026</p>
+                                <p>Building a full-stack Java/Spring Boot backend with sophisticated sentiment analysis, price prediction via OLS regression, and dynamic product search. Frontend features AI Score Ring visual motif across 11 pages.</p>
+                            </div>
+                        </div>
+                        <div class="timeline-item">
+                            <div class="timeline-marker"></div>
+                            <div class="timeline-content">
+                                <h3>Personal Portfolio Website (Completed)</h3>
+                                <p class="timeline-date">June 2026</p>
+                                <p>Created production-ready portfolio using vanilla HTML/CSS/JavaScript with SPA navigation, responsive design, and sophisticated navy/violet/cyan design system. Deployed as standalone website.</p>
+                            </div>
+                        </div>
+                        <div class="timeline-item">
+                            <div class="timeline-marker"></div>
+                            <div class="timeline-content">
+                                <h3>E-Commerce Platform Architecture</h3>
+                                <p class="timeline-date">Earlier 2026</p>
+                                <p>Principal Software Architect role for global price comparison platform. PostgreSQL schema (23 tables), FastAPI backend (44+ files), Docker containerization, and multi-site scraper architecture.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="about-sidebar">
+                    <div class="info-card">
+                        <h3>Quick Facts</h3>
+                        <ul>
+                            <li><strong>Location:</strong> Telangana, India</li>
+                            <li><strong>Focus:</strong> PM + Full-Stack Eng</li>
+                            <li><strong>Languages:</strong> Python, Java, JavaScript, SQL</li>
+                            <li><strong>Current:</strong> Finlatics PM Program</li>
+                        </ul>
+                    </div>
+
+                    <div class="info-card">
+                        <h3>Core Interests</h3>
+                        <ul>
+                            <li>Product Strategy & Design</li>
+                            <li>Full-Stack Web Systems</li>
+                            <li>Data Science & Analytics</li>
+                            <li>AI-Powered Applications</li>
+                            <li>Educational Tech</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- PROJECTS PAGE -->
+        <section class="page" id="projects-page" data-page="projects">
+            <div class="page-header">
+                <h1>Projects</h1>
+                <p class="subtitle">Production-grade systems and educational platforms</p>
+            </div>
+
+            <div class="projects-grid">
+                <!-- Project 1 -->
+                <div class="project-card">
+                    <div class="project-tag">In Progress</div>
+                    <h3>AI-Powered Price Comparison & Recommendation System</h3>
+                    <p class="project-description">
+                        Enterprise-grade e-commerce intelligence platform with sophisticated backend architecture, real-time price tracking, and AI-driven product recommendations.
+                    </p>
+                    <div class="project-tech">
+                        <span class="tech-badge">Java 21</span>
+                        <span class="tech-badge">Spring Boot</span>
+                        <span class="tech-badge">Spring Security</span>
+                        <span class="tech-badge">JWT</span>
+                        <span class="tech-badge">MySQL</span>
+                        <span class="tech-badge">HTML5/CSS3/JS</span>
+                    </div>
+                    <div class="project-features">
+                        <div class="feature">
+                            <span class="feature-icon">🔐</span> Stateless JWT auth with separate access/refresh tokens
+                        </div>
+                        <div class="feature">
+                            <span class="feature-icon">📊</span> Lexicon-based sentiment analysis with negation window
+                        </div>
+                        <div class="feature">
+                            <span class="feature-icon">🎯</span> OLS linear regression for price prediction with R² confidence scoring
+                        </div>
+                        <div class="feature">
+                            <span class="feature-icon">🎨</span> AI Score Ring CSS conic-gradient visual motif (11 pages)
+                        </div>
+                        <div class="feature">
+                            <span class="feature-icon">🔍</span> Specification-based dynamic product search
+                        </div>
+                        <div class="feature">
+                            <span class="feature-icon">✅</span> Category-by-category approval workflow
+                        </div>
+                    </div>
+                    <div class="project-links">
+                        <a href="#" class="project-link">Architecture Docs →</a>
+                        <a href="#" class="project-link">GitHub Repo →</a>
+                    </div>
+                </div>
+
+                <!-- Project 3 -->
+                <div class="project-card">
+                    <div class="project-tag">Completed</div>
+                    <h3>Professional Brain Teaser Game System</h3>
+                    <p class="project-description">
+                        Enterprise-grade interactive game with progressive difficulty levels, score-based progression, and polished enterprise UI. Available as both interactive widget and standalone HTML.
+                    </p>
+                    <div class="project-tech">
+                        <span class="tech-badge">HTML5</span>
+                        <span class="tech-badge">CSS3</span>
+                        <span class="tech-badge">Vanilla JS</span>
+                        <span class="tech-badge">DOM API</span>
+                    </div>
+                    <div class="project-features">
+                        <div class="feature">
+                            <span class="feature-icon">🎮</span> Progressive difficulty levels
+                        </div>
+                        <div class="feature">
+                            <span class="feature-icon">📊</span> Score-based progression system
+                        </div>
+                        <div class="feature">
+                            <span class="feature-icon">🎨</span> Enterprise-grade UI design
+                        </div>
+                        <div class="feature">
+                            <span class="feature-icon">⚡</span> Interactive widget format
+                        </div>
+                        <div class="feature">
+                            <span class="feature-icon">📱</span> Fully responsive design
+                        </div>
+                        <div class="feature">
+                            <span class="feature-icon">💾</span> Standalone HTML deployment
+                        </div>
+                    </div>
+                    <div class="project-links">
+                        <a href="#" class="project-link">Play Game →</a>
+                        <a href="#" class="project-link">View Code →</a>
+                    </div>
+                </div>
+
+                <!-- Project 4 -->
+                <div class="project-card">
+                    <div class="project-tag">Completed</div>
+                    <h3>Global E-Commerce Platform (System Design)</h3>
+                    <p class="project-description">
+                        Principal Software Architect role for production-grade price comparison platform. PostgreSQL schema with 23 tables, FastAPI backend (44+ files), Docker containerization.
+                    </p>
+                    <div class="project-tech">
+                        <span class="tech-badge">Python</span>
+                        <span class="tech-badge">FastAPI</span>
+                        <span class="tech-badge">PostgreSQL</span>
+                        <span class="tech-badge">Redis</span>
+                        <span class="tech-badge">Docker</span>
+                        <span class="tech-badge">Playwright/Selenium</span>
+                    </div>
+                    <div class="project-features">
+                        <div class="feature">
+                            <span class="feature-icon">🗄️</span> 23-table PostgreSQL schema with TimescaleDB hypertables
+                        </div>
+                        <div class="feature">
+                            <span class="feature-icon">🏗️</span> 44+ Python files across seven architectural layers
+                        </div>
+                        <div class="feature">
+                            <span class="feature-icon">🤖</span> Multi-site scraper (Amazon India, Flipkart, eBay)
+                        </div>
+                        <div class="feature">
+                            <span class="feature-icon">📦</span> Complete Docker containerization
+                        </div>
+                        <div class="feature">
+                            <span class="feature-icon">🔄</span> 22-module development roadmap
+                        </div>
+                        <div class="feature">
+                            <span class="feature-icon">🍔</span> Food delivery vertical (Swiggy, Zomato, Magicpin)
+                        </div>
+                    </div>
+                    <div class="project-links">
+                        <a href="#" class="project-link">System Design Doc →</a>
+                        <a href="#" class="project-link">Architecture Overview →</a>
+                    </div>
+                </div>
+
+                <!-- Project 5 -->
+                <div class="project-card">
+                    <div class="project-tag">Completed</div>
+                    <h3>DSA Problem Tracker (700+ Problems)</h3>
+                    <p class="project-description">
+                        Comprehensive problem-solving tracker with 700+ problems across 118 weeks covering multiple domains and programming languages with consistent UI conventions.
+                    </p>
+                    <div class="project-tech">
+                        <span class="tech-badge">HTML5</span>
+                        <span class="tech-badge">CSS3</span>
+                        <span class="tech-badge">JavaScript</span>
+                        <span class="tech-badge">Data Structures</span>
+                        <span class="tech-badge">Algorithms</span>
+                    </div>
+                    <div class="project-features">
+                        <div class="feature">
+                            <span class="feature-icon">📊</span> 700+ problems across 118 weeks
+                        </div>
+                        <div class="feature">
+                            <span class="feature-icon">🔗</span> SQL, Python, NumPy, Pandas, Matplotlib batches
+                        </div>
+                        <div class="feature">
+                            <span class="feature-icon">🎯</span> Consistent UI conventions throughout
+                        </div>
+                        <div class="feature">
+                            <span class="feature-icon">🔍</span> Non-LeetCode problems linked to tutorials
+                        </div>
+                        <div class="feature">
+                            <span class="feature-icon">📈</span> Structured progression tracking
+                        </div>
+                    </div>
+                    <div class="project-links">
+                        <a href="#" class="project-link">View Tracker →</a>
+                        <a href="#" class="project-link">Problem Sets →</a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- SKILLS PAGE -->
+        <section class="page" id="skills-page" data-page="skills">
+            <div class="page-header">
+                <h1>Skills & Expertise</h1>
+                <p class="subtitle">Technical depth across full-stack development, data science, and product strategy</p>
+            </div>
+
+            <div class="skills-container">
+                <div class="skill-category">
+                    <h2>Backend Engineering</h2>
+                    <div class="skill-grid">
+                        <div class="skill-item">
+                            <h4>Java & Spring Ecosystem</h4>
+                            <p>Spring Boot, Spring Security, Spring Data JPA, JWT Authentication, RESTful APIs</p>
+                        </div>
+                        <div class="skill-item">
+                            <h4>Python & Web Frameworks</h4>
+                            <p>FastAPI, Django, async programming, CLI tools, data pipeline orchestration</p>
+                        </div>
+                        <div class="skill-item">
+                            <h4>Databases</h4>
+                            <p>PostgreSQL, MySQL, Redis, TimescaleDB, pgvector, query optimization, schema design</p>
+                        </div>
+                        <div class="skill-item">
+                            <h4>System Architecture</h4>
+                            <p>Microservices, API design, containerization (Docker), scalability patterns, cloud deployment</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="skill-category">
+                    <h2>Frontend & Full-Stack</h2>
+                    <div class="skill-grid">
+                        <div class="skill-item">
+                            <h4>Frontend Technologies</h4>
+                            <p>HTML5, CSS3, Vanilla JavaScript, DOM manipulation, responsive design, accessibility</p>
+                        </div>
+                        <div class="skill-item">
+                            <h4>Modern Frameworks</h4>
+                            <p>React, component-based architecture, state management, hooks, performance optimization</p>
+                        </div>
+                        <div class="skill-item">
+                            <h4>UI/UX & Design Systems</h4>
+                            <p>Design tokens, CSS variables, typography systems, color theory, visual design principles</p>
+                        </div>
+                        <div class="skill-item">
+                            <h4>Full-Stack Integration</h4>
+                            <p>JWT authentication, API integration, real-time updates, progressive enhancement</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="skill-category">
+                    <h2>Data Science & Analytics</h2>
+                    <div class="skill-grid">
+                        <div class="skill-item">
+                            <h4>Data Analysis</h4>
+                            <p>Pandas, NumPy, data cleaning, statistical analysis, hypothesis testing, A/B testing design</p>
+                        </div>
+                        <div class="skill-item">
+                            <h4>Machine Learning & Regression</h4>
+                            <p>OLS linear regression, sentiment analysis, price prediction, model evaluation (R²), scikit-learn</p>
+                        </div>
+                        <div class="skill-item">
+                            <h4>Visualization & Reporting</h4>
+                            <p>Matplotlib, data visualization best practices, PDF generation (ReportLab), interactive dashboards</p>
+                        </div>
+                        <div class="skill-item">
+                            <h4>Statistical Methods</h4>
+                            <p>Power analysis, ETS forecasting, confidence intervals, statistical rigor, experiment design</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="skill-category">
+                    <h2>Product Management & Strategy</h2>
+                    <div class="skill-grid">
+                        <div class="skill-item">
+                            <h4>Product Design</h4>
+                            <p>Feature prioritization, user-centric design, requirements specification, wireframing, user flows</p>
+                        </div>
+                        <div class="skill-item">
+                            <h4>Growth & Monetization</h4>
+                            <p>GTM strategy, pricing models, value-based pricing, growth loops, unit economics, retention analysis</p>
+                        </div>
+                        <div class="skill-item">
+                            <h4>Data-Driven Decisions</h4>
+                            <p>Metrics definition, A/B testing, forecasting, KPI tracking, performance analysis, experiment planning</p>
+                        </div>
+                        <div class="skill-item">
+                            <h4>Cross-functional Leadership</h4>
+                            <p>Stakeholder management, roadmap planning, crisis response, team coordination, documentation</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="skill-category">
+                    <h2>Specialized Tools & Techniques</h2>
+                    <div class="skill-grid">
+                        <div class="skill-item">
+                            <h4>Web Scraping & Automation</h4>
+                            <p>Selenium, Playwright, BeautifulSoup, multi-site data collection, data extraction pipelines</p>
+                        </div>
+                        <div class="skill-item">
+                            <h4>Document Generation</h4>
+                            <p>PDF creation (ReportLab), Word docs (python-docx), automated report generation, formatting</p>
+                        </div>
+                        <div class="skill-item">
+                            <h4>Version Control & DevOps</h4>
+                            <p>Git/GitHub, CI/CD pipelines, Docker containerization, deployment automation</p>
+                        </div>
+                        <div class="skill-item">
+                            <h4>Educational Content</h4>
+                            <p>Curriculum design, tutorial creation, copy-paste-ready code, reference materials, documentation</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="proficiency-matrix">
+                <h2>Proficiency Levels</h2>
+                <table class="matrix-table">
+                    <thead>
+                        <tr>
+                            <th>Skill</th>
+                            <th>Proficiency</th>
+                            <th>Years</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td>Python</td>
+                            <td><div class="proficiency-bar" style="width: 90%;"></div></td>
+                            <td>3+</td>
+                        </tr>
+                        <tr>
+                            <td>Java</td>
+                            <td><div class="proficiency-bar" style="width: 85%;"></div></td>
+                            <td>2+</td>
+                        </tr>
+                        <tr>
+                            <td>JavaScript</td>
+                            <td><div class="proficiency-bar" style="width: 85%;"></div></td>
+                            <td>3+</td>
+                        </tr>
+                        <tr>
+                            <td>SQL</td>
+                            <td><div class="proficiency-bar" style="width: 88%;"></div></td>
+                            <td>3+</td>
+                        </tr>
+                        <tr>
+                            <td>React</td>
+                            <td><div class="proficiency-bar" style="width: 80%;"></div></td>
+                            <td>2+</td>
+                        </tr>
+                        <tr>
+                            <td>Product Strategy</td>
+                            <td><div class="proficiency-bar" style="width: 85%;"></div></td>
+                            <td>1+</td>
+                        </tr>
+                        <tr>
+                            <td>Data Science</td>
+                            <td><div class="proficiency-bar" style="width: 82%;"></div></td>
+                            <td>2+</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+        </section>
+
+        <!-- CONTACT PAGE -->
+        <section class="page" id="contact-page" data-page="contact">
+            <div class="page-header">
+                <h1>Get In Touch</h1>
+                <p class="subtitle">Let's build something amazing together</p>
+            </div>
+
+            <div class="contact-content">
+                <div class="contact-form-wrapper">
+                    <form id="contactForm" class="contact-form">
+                        <div class="form-group">
+                            <label for="name">Name</label>
+                            <input type="text" id="name" name="name" required placeholder="Your name">
+                        </div>
+                        <div class="form-group">
+                            <label for="email">Email</label>
+                            <input type="email" id="email" name="email" required placeholder="your.email@example.com">
+                        </div>
+                        <div class="form-group">
+                            <label for="subject">Subject</label>
+                            <input type="text" id="subject" name="subject" required placeholder="What's this about?">
+                        </div>
+                        <div class="form-group">
+                            <label for="message">Message</label>
+                            <textarea id="message" name="message" required placeholder="Your message..." rows="6"></textarea>
+                        </div>
+                        <button type="submit" class="btn btn-primary">Send Message</button>
+                    </form>
+                    <div class="form-success" id="formSuccess" style="display: none;">
+                        <div class="success-icon">✓</div>
+                        <h3>Message Sent!</h3>
+                        <p>Thanks for reaching out. I'll get back to you soon.</p>
+                    </div>
+                </div>
+
+                <div class="contact-info">
+                    <h2>Connect With Me</h2>
+                    <div class="contact-links">
+                        <a href="mailto:shivaprasadgandhe@gmail.com" class="contact-link">
+                            <span class="link-icon">✉️</span>
+                            <span class="link-text">Email</span>
+                        </a>
+                        <a href="https://github.com" target="_blank" class="contact-link">
+                            <span class="link-icon">💻</span>
+                            <span class="link-text">GitHub</span>
+                        </a>
+                        <a href="https://linkedin.com" target="_blank" class="contact-link">
+                            <span class="link-icon">🔗</span>
+                            <span class="link-text">LinkedIn</span>
+                        </a>
+                        <a href="https://twitter.com" target="_blank" class="contact-link">
+                            <span class="link-icon">𝕏</span>
+                            <span class="link-text">Twitter</span>
+                        </a>
+                    </div>
+
+                    <div class="contact-details">
+                        <h3>Contact Details</h3>
+                        <p><strong>Email:</strong> shivaprasadgandhe@gmail.com</p>
+                        <p><strong>Mobile:</strong> +91 9505094807</p>
+                        <p><strong>Based In:</strong> Telangana, India</p>
+                        <p style="font-size: 0.9rem; color: var(--text-secondary); margin-top: 0.5rem;">Available for remote collaborations and full-time opportunities</p>
+                    </div>
+
+                    <div class="contact-cta">
+                        <h3>Quick Links</h3>
+                        <ul>
+                            <li><a href="#" data-page="projects">View My Projects</a></li>
+                            <li><a href="#" data-page="about">Read My Story</a></li>
+                            <li><a href="#" data-page="skills">Explore Skills</a></li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="footer-content">
+            <p>&copy; 2026 G.Shiva Prasad. All rights reserved.</p>
+            <p>Crafted with <span class="heart">❤️</span> using vanilla HTML, CSS & JavaScript</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
